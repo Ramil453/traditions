@@ -511,7 +511,7 @@ a {
 }
 
 .contact-text > p:nth-child(2) {
-	font-size: 20px;
+	font-size: 18px;
 	font-family: 'Golos Text', sans-serif;
 	font-weight: 500;
 }
@@ -522,7 +522,7 @@ a {
 }
 
 .contact-text > p {
-	font-size: 20px;
+	font-size: 18px;
 	font-weight: 400;
 }
 
@@ -801,14 +801,16 @@ a {
 	.product-cards__wrapper {
 		grid-template-columns: repeat(1, 1fr);
 	}
-	.product-card__image {
-	}
 	.burger-menu__wrapper {
 		display: block;
 	}
 	.header-list,
 	.header-phone__wrapper {
 		display: none;
+	}
+	.form {
+		border-radius: 20px;
+		padding: 40px 30px;
 	}
 	.footer {
 		flex-direction: column;
